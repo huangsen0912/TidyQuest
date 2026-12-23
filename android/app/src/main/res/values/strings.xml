@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">TidyQuest</string>
+    <string name="title_activity_main">TidyQuest</string>
+    <string name="package_name">cv.spoplar.tidyquest</string>
+    <string name="custom_url_scheme">cv.spoplar.tidyquest</string>
+</resources>

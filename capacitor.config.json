@@ -1,0 +1,22 @@
+{
+  "appId": "cv.spoplar.tidyquest",
+  "appName": "TidyQuest",
+  "webDir": "www",
+  "server": {
+    "url": "https://quest.spoplar.cv",
+    "cleartext": false,
+    "allowNavigation": ["quest.spoplar.cv"]
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchAutoHide": true,
+      "launchShowDuration": 1200,
+      "backgroundColor": "#f6f7f9",
+      "showSpinner": false
+    },
+    "StatusBar": {
+      "style": "DARK",
+      "backgroundColor": "#ffffff"
+    }
+  }
+}
